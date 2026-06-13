@@ -1,0 +1,17 @@
+{
+  "name": "hyperjs-router-task",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "build": "napi build --platform --release && tsc"
+  },
+  "dependencies": {
+    "@types/node": "^20.0.0",
+    "@types/express-serve-static-core": "^4.19.0",
+    "typescript": "^5.4.0"
+  },
+  "devDependencies": {
+    "@napi-rs/cli": ">=2.0.0"
+  }
+}
